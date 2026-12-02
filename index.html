@@ -101,4 +101,11 @@ x.kg=kg;x.r=r;persist();t.textContent='Corregido';document.getElementById('l-'+i
 if(t.dataset.x){log.splice(+t.dataset.x,1);persist();render()}});
 document.addEventListener('change',ev=>{if(ev.target.id==='sel'){sel=ev.target.value;render()}});
 render();
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
+
+
 </script></body></html>
